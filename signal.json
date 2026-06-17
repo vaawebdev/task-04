@@ -1,0 +1,12 @@
+{
+  "test_validation_mode": "subset",
+  "validation_test_files": [
+    "packages/http-client/tests/unit/Internal/MergePathsTest.php",
+    "packages/http-client/tests/unit/Internal/RemoveDotSegmentsTest.php",
+    "packages/http-client/tests/unit/Internal/OriginTest.php",
+    "packages/hpack/tests/unit/Internal/IntegerCodecTest.php",
+    "packages/hpack/tests/unit/Internal/StaticTableTest.php"
+  ],
+  "validation_test_file_count": 5,
+  "validation_tests_executed": 55
+}
